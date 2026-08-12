@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  /* Core Brand Colors */
+  --color-ink: #0A2540;
+  --color-signal: #00D4B2;
+  --color-signalDeep: #059669;
+  
+  /* Backgrounds & Surfaces */
+  --color-mist: #F8F9FA;
+  --color-panel: #F0F4F8;
+  --color-sage: #E6F0EE;
+  
+  /* Text Accents */
+  --color-slate: #4A5568;
+  --color-fog: #A0AEC0;
+
+  /* Typography */
+  --font-display: "Inter", system-ui, -apple-system, sans-serif;
+
+  /* Custom Animations */
+  --animate-marquee: marquee 30s linear infinite;
+  
+  @keyframes marquee {
+    0% { transform: translateX(0%); }
+    100% { transform: translateX(-50%); }
+  }
+}
