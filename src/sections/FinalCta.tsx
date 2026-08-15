@@ -25,16 +25,16 @@ const FinalCta = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-         className="relative bg-ink rounded-[40px] md:rounded-[48px] p-8 sm:p-12 md:p-24 text-center overflow-hidden"
+         className="relative bg-ink rounded-[32px] sm:rounded-[40px] md:rounded-[48px] px-6 py-12 sm:p-12 md:p-24 text-center overflow-hidden"
         >
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-signal/20 rounded-full blur-[100px] pointer-events-none" />
 
-          <div className="relative z-10 max-w-3xl mx-auto">
-           <h2 className="font-display text-4xl sm:text-5xl md:text-7xl font-semibold text-white mb-6 tracking-tight">
+          <div className="relative z-10 max-w-3xl mx-auto min-w-0">
+           <h2 className="font-display text-[clamp(1.9rem,7vw,72px)] font-semibold text-white mb-6 tracking-tight break-words">
               Partner in the <br />
               <span className="text-signal">Next Breakthrough.</span>
             </h2>
-            <p className="text-xl text-fog mb-10">
+            <p className="text-base sm:text-lg md:text-xl text-fog mb-10">
               Join us in translating complex biology into life-saving therapies. Let's shape the
               future of human health together.
             </p>

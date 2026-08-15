@@ -14,7 +14,7 @@ const Hero = () => {
     >
       {/* Main Content Grid */}
       <div className="relative z-10 w-full max-w-7xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-10 items-center mt-auto md:mt-10">
-        <div className="flex flex-col items-start text-left">
+        <div className="flex flex-col items-start text-left min-w-0">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -28,7 +28,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1 }}
-           className="font-display text-4xl sm:text-5xl md:text-7xl lg:text-[80px] font-semibold tracking-tight leading-[1.05] mb-6 text-ink"
+           className="font-display text-[clamp(2.1rem,8vw,80px)] font-semibold tracking-tight leading-[1.08] mb-6 text-ink break-words max-w-full"
           >
             Engineering the <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-signal to-signalDeep">
@@ -40,7 +40,7 @@ const Hero = () => {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className="text-lg md:text-xl font-medium text-slate max-w-xl leading-relaxed mb-10"
+            className="text-base sm:text-lg md:text-xl font-medium text-slate max-w-xl leading-relaxed mb-10"
           >
             We decode cellular complexity at the molecular level, turning terabytes of
             biological noise into targeted biologics. No assumptions — just precision,
@@ -57,7 +57,7 @@ const Hero = () => {
               href="#pipeline"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
-              className="group relative px-8 py-4 bg-ink text-white rounded-full overflow-hidden text-base font-semibold shadow-xl shadow-ink/20 text-center w-full sm:w-auto"
+              className="group relative px-6 sm:px-8 py-4 bg-ink text-white rounded-full overflow-hidden text-base font-semibold shadow-xl shadow-ink/20 text-center w-full sm:w-auto"
             >
               <div className="absolute inset-0 bg-signal translate-y-[100%] group-hover:translate-y-0 transition-transform duration-300 ease-out" />
               <span className="relative z-10 flex items-center justify-center gap-2">
@@ -71,7 +71,7 @@ const Hero = () => {
               href="#final-cta"
               whileHover={{ scale: 1.05, y: -2 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 rounded-full text-base font-semibold border border-ink/20 text-ink hover:bg-white transition-colors duration-300 text-center w-full sm:w-auto"
+              className="px-6 sm:px-8 py-4 rounded-full text-base font-semibold border border-ink/20 text-ink hover:bg-white transition-colors duration-300 text-center w-full sm:w-auto"
             >
               Partner With Us
             </motion.a>
