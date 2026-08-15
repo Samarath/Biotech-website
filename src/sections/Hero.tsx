@@ -1,11 +1,10 @@
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useRef } from 'react';
 import Helix from '../components/common/Helix';
 
 const Hero = () => {
   const containerRef = useRef<HTMLDivElement>(null);
-  const { scrollYProgress } = useScroll({ target: containerRef, offset: ['start start', 'end start'] });
-  const yShapes = useTransform(scrollYProgress, [0, 1], [0, -100]);
+  // const { scrollYProgress } = useScroll({ target: containerRef, offset: ['start start', 'end start'] });
 
   return (
     <section
@@ -13,14 +12,6 @@ const Hero = () => {
       ref={containerRef}
       className="relative min-h-screen bg-mist text-ink overflow-hidden flex flex-col pt-16 pb-16 px-6 md:px-12"
     >
-      {/* Refined Concentric "Eye" Background - Avoids navbar overlap on mobile */}
-      <motion.div style={{ y: yShapes }} className="absolute inset-0 z-0 pointer-events-none flex items-center justify-center opacity-70">
-        <div className="absolute top-[10%] md:top-[15%] right-[-20%] md:right-[5%] w-[400px] h-[400px] md:w-[650px] md:h-[650px] rounded-full border-[1px] border-signal/20" />
-        <div className="absolute top-[18%] md:top-[22%] right-[-5%] md:right-[12.5%] w-[250px] h-[250px] md:w-[450px] md:h-[450px] rounded-full border-[1px] border-signal/30" />
-        <div className="absolute top-[25%] md:top-[31%] right-[8%] md:right-[22.5%] w-[120px] h-[120px] md:w-[250px] md:h-[250px] rounded-full border-[1px] border-signal/50" />
-        <div className="absolute -left-10 md:-left-20 top-1/4 w-[250px] h-[250px] md:w-[400px] md:h-[400px] bg-gradient-to-tr from-signal/15 to-transparent rounded-full blur-3xl" />
-      </motion.div>
-
       {/* Main Content Grid */}
       <div className="relative z-10 w-full max-w-7xl mx-auto grid lg:grid-cols-[1.1fr_0.9fr] gap-10 items-center mt-auto md:mt-10">
         <div className="flex flex-col items-start text-left">
@@ -94,11 +85,11 @@ const Hero = () => {
           transition={{ duration: 1, delay: 0.4 }}
           className="hidden lg:flex justify-center"
         >
-          <Helix />
+         <Helix />
         </motion.div>
       </div>
 
-      {/* Stats row moved BELOW the grid so it never overlaps the helix */}
+      {/* Stats row moved BELOW the grid so it never overlaps */}
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
@@ -110,12 +101,6 @@ const Hero = () => {
           <span className="hidden md:block w-1 h-1 rounded-full bg-signal shrink-0" />
           <span>3 Active Phase II Trials</span>
         </div>
-        
-        {/* Scroll indicator moved alongside stats */}
-        {/* <div className="flex items-center gap-4 text-slate/60">
-          <span>Scroll</span>
-          <div className="w-12 h-[1px] bg-gradient-to-r from-slate/60 to-transparent" />
-        </div> */}
       </motion.div>
     </section>
   );
