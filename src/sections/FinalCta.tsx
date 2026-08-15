@@ -25,12 +25,12 @@ const FinalCta = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="relative bg-ink rounded-[48px] p-12 md:p-24 text-center overflow-hidden"
+         className="relative bg-ink rounded-[40px] md:rounded-[48px] p-8 sm:p-12 md:p-24 text-center overflow-hidden"
         >
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-signal/20 rounded-full blur-[100px] pointer-events-none" />
 
           <div className="relative z-10 max-w-3xl mx-auto">
-            <h2 className="font-display text-5xl md:text-7xl font-semibold text-white mb-6 tracking-tight">
+           <h2 className="font-display text-4xl sm:text-5xl md:text-7xl font-semibold text-white mb-6 tracking-tight">
               Partner in the <br />
               <span className="text-signal">Next Breakthrough.</span>
             </h2>

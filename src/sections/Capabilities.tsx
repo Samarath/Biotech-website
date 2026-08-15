@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 const Capabilities = () => {
   return (
-    <section id="company" className="py-20 px-6 md:px-12 bg-white">
+  <section id="company" className="py-24 px-4 sm:px-6 md:px-12 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16">
           <h2 className="text-sm font-bold tracking-widest text-signal uppercase mb-3">Capabilities</h2>
@@ -66,7 +66,7 @@ const Capabilities = () => {
             viewport={{ once: true }}
             transition={{ delay: 0.3 }}
             whileHover={{ y: -6 }}
-            className="md:col-span-2 p-8 rounded-[32px] bg-white border border-ink/10 shadow-sm flex flex-col justify-end transition-shadow hover:shadow-xl hover:shadow-ink/5"
+            className="md:col-span-2 p-8 rounded-[40px] bg-white border border-ink/10 shadow-sm flex flex-col justify-end transition-shadow hover:shadow-xl hover:shadow-ink/5"
           >
             <h4 className="text-2xl font-bold text-ink mb-2">Therapeutic Engineering</h4>
             <p className="text-slate">
